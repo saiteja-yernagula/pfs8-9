@@ -58,6 +58,35 @@
             gap:20px;
             grid-template-columns: 1fr 4fr;
         }
+
+        @media screen and (width<900px){
+            .s1{
+                grid-template-columns: 1fr 1fr 1fr;
+
+            }
+            .s2 img{
+                width:200px;
+            }
+        }
+       
+        @media screen and (width<600px){
+            .s1,footer{
+                grid-template-columns: 1fr 1fr;
+            }
+              .s2 img{
+                width:200px;
+            }
+        }
+        
+         @media screen and (width<400px){
+            .s1,footer{
+                grid-template-columns: 1fr;
+            }
+            html{
+                font-size: 10px;
+            }
+        }
+
     </style>
 </head>
 
